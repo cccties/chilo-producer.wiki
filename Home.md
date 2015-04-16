@@ -32,6 +32,6 @@ This software is provided as a part of CHiLOⓇ.
 
 |Index concerning CHiLO| |
 |---|---|
-|[About CHiLO](http://www.cccties.org/activities/chilo/)|Overview of CHiLO|
-|[Trying Out CHiLO](http://www.cccties.org/activities/chilo/trying-out-chilo/)|Overview of CHiLO System|
+|[About CHiLO](http://www.cccties.org/en/activities/chilo/)|Overview of CHiLO|
+|[Trying Out CHiLO](http://www.cccties.org/en/activities/chilo/trying-out-chilo/)|Overview of CHiLO System|
 |[CHiLO Book Library](http://chilos.jp)|Open library for CHiLO Books dispributed free of charge|

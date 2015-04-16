@@ -1,3 +1,5 @@
+English version is [HERE](#english).
+
 [CHiLO](http://www.cccties.org/activities/chilo/)Ⓡ は、オープンエデュケーションの普及を目的に、[NPO CCC-TIES](http://www.cccties.org)によりが開発した、電子書籍を使った次世代学習システムです。
  このソフトウェアは、CHiLOⓇ の一部として提供されています。
 
@@ -18,7 +20,7 @@
 
 ***
 
-[CHiLO](http://www.cccties.org/activities/chilo/)Ⓡ is a next-generation learning system utilizing ebooks developed by [NPO CCC-TIES](http://www.cccties.org), aiming at dissimination of open education.
+<a name="english"> [CHiLO](http://www.cccties.org/activities/chilo/)Ⓡ is a next-generation learning system utilizing ebooks developed by [NPO CCC-TIES](http://www.cccties.org), aiming at dissimination of open education.
 This software is provided as a part of CHiLOⓇ.
 
 |Index of CHiLO Producer| |

@@ -23,12 +23,12 @@ This software is provided as a part of CHiLOⓇ.
 
 |Index of CHiLO Producer| |
 |---|---|
-|[The Structure of CHiLO Book](Structure of https://github.com/cccties/CHiLO-Producer/wiki/00.CHiLO-Book)|Read before producing CHiLO Books|
-|[Production of CHiLO Book](Production of https://github.com/cccties/CHiLO-Producer/wiki/01.CHiLO-Book)|How to produce CHiLO Books utilizing CHiLO Producer|
-|[Common errors](https://github.com/cccties/CHiLO-Producer/wiki/02. common errors)|CHiLO Book output errors|
-|[Usage tips](https://github.com/cccties/CHiLO-Producer/wiki/03. usage tips)|For modifing designs|
+|[The Structure of CHiLO Book](https://github.com/cccties/chilo-producer/wiki/e00.Structure-of-CHiLO-Book)|Read before producing CHiLO Books|
+|[Production of CHiLO Book](https://github.com/cccties/chilo-producer/wiki/e01.Production-of-CHiLO-Book)|How to produce CHiLO Books utilizing CHiLO Producer|
+|[Common errors](https://github.com/cccties/chilo-producer/wiki/e02.Common-Errors)|CHiLO Book output errors|
+|[Usage tips](https://github.com/cccties/chilo-producer/wiki/e03.Usage-Tips)|For modifing designs|
 |[Issues](https://github.com/cccties/CHiLO-Producer/issues)|Enter problems, questions, or requests.|
-|[Contact](http://www.cccties.org/contact/)|Other inquiries enter here|
+|[Contact](http://www.cccties.org/en/contact/)|Other inquiries enter here|
 
 |Index concerning CHiLO| |
 |---|---|
